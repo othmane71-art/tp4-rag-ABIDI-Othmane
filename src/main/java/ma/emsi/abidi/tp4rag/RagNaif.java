@@ -38,6 +38,8 @@ public class RagNaif {
                 .apiKey(llmKey)
                 .modelName("gemini-3.5-flash-lite")
                 .temperature(0.3)
+                .logRequests(true)
+                .logResponses(true)
                 .build();
 
         // ===== Phase 1 : enregistrement des embeddings =====
