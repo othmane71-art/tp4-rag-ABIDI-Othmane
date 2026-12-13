@@ -30,6 +30,7 @@ public class TestTranformationQuestion {
 
     private static final String NOM_PDF = "rag.pdf";
 
+    //private static final boolean AVEC_COMPRESSION = false;
     private static final boolean AVEC_COMPRESSION = true;
 
     public static void main(String[] args) {
